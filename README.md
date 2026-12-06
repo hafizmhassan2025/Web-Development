@@ -1,2 +1,1 @@
-# JavaScript-practice
-This is my Js practice repository
+# This Repository contains the Web Development Notes
